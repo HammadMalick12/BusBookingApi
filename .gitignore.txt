@@ -1,0 +1,50 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Publish folder
+publish/
+
+# NuGet
+*.nupkg
+packages/
+
+# Entity Framework
+Migrations/
+
+# Secrets
+secrets.json
+
+# IIS
+*.dbmdl
+
+# Others
+*.cache
+*.pid
+*.seed

@@ -1,0 +1,17 @@
+﻿using Domain.Entities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Application.Interfaces.Repositories
+{
+    public interface IBookingRepository
+    {
+        Task<Booking?> GetByIdAsync(Guid id);
+        Task<Guid> AddAsync(Booking booking);
+        Task<bool> ExistsAsync(Guid id);
+    }
+
+}

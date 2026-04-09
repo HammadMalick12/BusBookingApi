@@ -1,0 +1,11 @@
+C:\Users\atl\Desktop\BusBookingApi\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\atl\Desktop\BusBookingApi\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\atl\Desktop\BusBookingApi\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\atl\Desktop\BusBookingApi\Domain\obj\Debug\net8.0\ref\Domain.dll

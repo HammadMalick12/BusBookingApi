@@ -1,0 +1,698 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\atl\\Desktop\\BusBookingApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\extensions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\extensions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\data\\mysqlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\mysqlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\business\\bookingbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\business\\bookingbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\services\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\pricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\services\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\settings\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\settings\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\dtos\\responses\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\dtos\\responses\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\dtos\\requests\\sendemailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\dtos\\requests\\sendemailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\dtos\\requests\\createbookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\dtos\\requests\\createbookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|c:\\users\\atl\\desktop\\busbookingapi\\domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|c:\\users\\atl\\desktop\\busbookingapi\\domain\\enums\\triptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\triptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|c:\\users\\atl\\desktop\\busbookingapi\\domain\\entities\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\busbookingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\busbookingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\business\\emailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\business\\emailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|c:\\users\\atl\\desktop\\busbookingapi\\domain\\entities\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\repositories\\emaillogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\emaillogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|c:\\users\\atl\\desktop\\busbookingapi\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0EDBE41D-5743-4CB2-AB0B-D2191E402986}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\busbookingapi.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\busbookingapi.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|c:\\users\\atl\\desktop\\busbookingapi\\busbookingapi\\extensions\\applicationbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96EC5FFA-AB02-4E46-AC00-9A6098A24126}|BusBookingApi\\BusBookingApi.csproj|solutionrelative:busbookingapi\\extensions\\applicationbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|c:\\users\\atl\\desktop\\busbookingapi\\infrastructure\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9440D93E-5CDA-41B8-B45C-46E5A1C23493}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\repositories\\iemaillogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iemaillogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\services\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\services\\ipricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\repositories\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\validators\\sendemailvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\validators\\sendemailvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|c:\\users\\atl\\desktop\\busbookingapi\\application\\validators\\createbookingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F39FC9-AE7B-4E81-9820-C313CF05F319}|Application\\Application.csproj|solutionrelative:application\\validators\\createbookingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MySqlContext.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Data\\MySqlContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\MySqlContext.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Data\\MySqlContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\MySqlContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:24:13.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "BusBookingApi\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "BusBookingApi\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwDoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:55:50.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "BusBookingApi\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "BusBookingApi\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwEgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:55:14.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BusBookingApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BusBookingApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T19:06:56.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "BusBookingApi\\Controllers\\EmailController.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "BusBookingApi\\Controllers\\EmailController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:55:28.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Program.cs",
+              "RelativeDocumentMoniker": "BusBookingApi\\Program.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Program.cs",
+              "RelativeToolTip": "BusBookingApi\\Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAqwGUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T14:02:06.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\appsettings.json",
+              "RelativeDocumentMoniker": "BusBookingApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\appsettings.json",
+              "RelativeToolTip": "BusBookingApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T14:03:02.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Extensions\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Extensions\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Extensions\\ServiceRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Extensions\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA6wB4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:32:07.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Business\\BookingBusiness.cs",
+              "RelativeDocumentMoniker": "Application\\Business\\BookingBusiness.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Business\\BookingBusiness.cs",
+              "RelativeToolTip": "Application\\Business\\BookingBusiness.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:41:32.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PricingService.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Services\\PricingService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\PricingService.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Services\\PricingService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\PricingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:31:29.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SmtpEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Services\\SmtpEmailService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\SmtpEmailService.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Services\\SmtpEmailService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\SmtpEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:31:11.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Settings\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Settings\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Settings\\EmailSettings.cs",
+              "RelativeToolTip": "Infrastructure\\Settings\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:31:51.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Responses\\BookingResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOS\\Responses\\BookingResponseDto.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Responses\\BookingResponseDto.cs",
+              "RelativeToolTip": "Application\\DTOS\\Responses\\BookingResponseDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:33:15.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SendEmailRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Requests\\SendEmailRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOS\\Requests\\SendEmailRequestDto.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Requests\\SendEmailRequestDto.cs",
+              "RelativeToolTip": "Application\\DTOS\\Requests\\SendEmailRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:32:52.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateBookingRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Requests\\CreateBookingRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOS\\Requests\\CreateBookingRequestDto.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\DTOS\\Requests\\CreateBookingRequestDto.cs",
+              "RelativeToolTip": "Application\\DTOS\\Requests\\CreateBookingRequestDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:32:36.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Mappings\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Mappings\\AutoMapperProfile.cs",
+              "RelativeToolTip": "Application\\Mappings\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:34:31.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Booking.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\Booking.cs",
+              "RelativeToolTip": "Domain\\Entities\\Booking.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:19:58.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:29:50.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TripType.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Enums\\TripType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\TripType.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Enums\\TripType.cs",
+              "RelativeToolTip": "Domain\\Enums\\TripType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:21:32.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\Trip.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Trip.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\Trip.cs",
+              "RelativeToolTip": "Domain\\Entities\\Trip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:20:23.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BusBookingApi.csproj",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\BusBookingApi.csproj",
+              "RelativeDocumentMoniker": "BusBookingApi\\BusBookingApi.csproj",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\BusBookingApi.csproj",
+              "RelativeToolTip": "BusBookingApi\\BusBookingApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T10:55:24.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmailBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Business\\EmailBusiness.cs",
+              "RelativeDocumentMoniker": "Application\\Business\\EmailBusiness.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Business\\EmailBusiness.cs",
+              "RelativeToolTip": "Application\\Business\\EmailBusiness.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:41:48.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "Application\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "Application\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:35:06.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:35:26.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T10:52:03.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmailLog.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\EmailLog.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\EmailLog.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Entities\\EmailLog.cs",
+              "RelativeToolTip": "Domain\\Entities\\EmailLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:21:03.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmailLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\EmailLogRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\EmailLogRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\EmailLogRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\EmailLogRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIAwwCAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:30:29.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T10:34:42.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T10:59:05.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BusBookingApi.csproj.Backup.tmp",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\BusBookingApi.csproj.Backup.tmp",
+              "RelativeDocumentMoniker": "BusBookingApi\\BusBookingApi.csproj.Backup.tmp",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\BusBookingApi.csproj.Backup.tmp",
+              "RelativeToolTip": "BusBookingApi\\BusBookingApi.csproj.Backup.tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-12T14:19:11.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BusBookingApi\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\appsettings.Development.json",
+              "RelativeToolTip": "BusBookingApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T14:18:04.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationBuilderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Extensions\\ApplicationBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "BusBookingApi\\Extensions\\ApplicationBuilderExtensions.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\BusBookingApi\\Extensions\\ApplicationBuilderExtensions.cs",
+              "RelativeToolTip": "BusBookingApi\\Extensions\\ApplicationBuilderExtensions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA1wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:56:20.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:30:49.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TripRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\TripRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\TripRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Infrastructure\\Repositories\\TripRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\TripRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:30:10.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IEmailLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IEmailLogRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IEmailLogRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IEmailLogRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IEmailLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:30:25.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IPricingService.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Services\\IPricingService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Services\\IPricingService.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Services\\IPricingService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Services\\IPricingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:31:43.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:31:20.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:30:45.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ITripRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\ITripRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\ITripRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\ITripRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\ITripRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:30:03.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:29:43.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SendEmailValidator.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Validators\\SendEmailValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\SendEmailValidator.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Validators\\SendEmailValidator.cs",
+              "RelativeToolTip": "Application\\Validators\\SendEmailValidator.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:34:01.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateBookingValidator.cs",
+              "DocumentMoniker": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Validators\\CreateBookingValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\CreateBookingValidator.cs",
+              "ToolTip": "C:\\Users\\atl\\Desktop\\BusBookingApi\\Application\\Validators\\CreateBookingValidator.cs",
+              "RelativeToolTip": "Application\\Validators\\CreateBookingValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:33:43.876Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
